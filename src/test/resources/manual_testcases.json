@@ -1,0 +1,38 @@
+[
+  {
+    "TestCaseID": "TC001",
+    "Title": "Kiểm tra tìm kiếm trên trang Dantri",
+    "Precondition": "Người dùng đã truy cập trang chủ Dantri",
+    "Steps": [
+      "Truy cập trang https://dantri.com.vn",
+      "Click vào ô tìm kiếm",
+      "Nhập \"Tin tức\" vào ô tìm kiếm"
+    ],
+    "ExpectedResult": "Ô tìm kiếm hiển thị",
+    "Priority": "High",
+    "Tags": ["search", "homepage"]
+  },
+  {
+    "TestCaseID": "TC002",
+    "Title": "Kiểm tra truy cập trang chủ",
+    "Precondition": "Không có",
+    "Steps": [
+      "Truy cập trang https://dantri.com.vn"
+    ],
+    "ExpectedResult": "Trang chủ hiển thị",
+    "Priority": "Medium",
+    "Tags": ["homepage"]
+  },
+  {
+    "TestCaseID": "TC003",
+    "Title": "Kiểm tra click nút đăng nhập",
+    "Precondition": "Người dùng đã truy cập trang chủ Dantri",
+    "Steps": [
+      "Truy cập trang https://dantri.com.vn",
+      "Click vào nút đăng nhập"
+    ],
+    "ExpectedResult": "Form đăng nhập hiển thị",
+    "Priority": "High",
+    "Tags": ["login", "homepage"]
+  }
+]

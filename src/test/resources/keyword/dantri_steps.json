@@ -1,0 +1,30 @@
+[
+  {
+    "name": "I go to url {string}",
+    "type": "Given",
+    "description": "Truy cập vào một đường dẫn bất kỳ.",
+    "params": ["url"],
+    "example": "Given I go to url \"https://dantri.com.vn\""
+  },
+  {
+    "name": "I click element with xpath {string}",
+    "type": "When",
+    "description": "Click vào element với xpath chỉ định.",
+    "params": ["xpath"],
+    "example": "When I click element with xpath \"//input[@class='input-search-header']\""
+  },
+  {
+    "name": "I enter {string} into element with xpath {string}",
+    "type": "When",
+    "description": "Nhập text vào element với xpath chỉ định.",
+    "params": ["text", "xpath"],
+    "example": "When I enter \"Tin tức\" into element with xpath \"//input[@class='input-search-header']\""
+  },
+  {
+    "name": "element with xpath {string} should be visible",
+    "type": "Then",
+    "description": "Kiểm tra element với xpath chỉ định hiển thị trên màn hình.",
+    "params": ["xpath"],
+    "example": "Then element with xpath \"//input[@class='input-search-header']\" should be visible"
+  }
+]

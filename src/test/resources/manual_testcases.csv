@@ -1,0 +1,4 @@
+TestCaseID,Title,Step,ExpectedResult
+TC001,Kiểm tra tìm kiếm trên trang Dantri,"1. Truy cập trang https://dantri.com.vn 2. Click vào ô tìm kiếm 3. Nhập ""Tin tức"" vào ô tìm kiếm",Ô tìm kiếm hiển thị
+TC002,Kiểm tra truy cập trang chủ,1. Truy cập trang https://dantri.com.vn,Trang chủ hiển thị
+TC003,Kiểm tra click nút đăng nhập,1. Truy cập trang https://dantri.com.vn 2. Click vào nút đăng nhập,Form đăng nhập hiển thị
